@@ -1,0 +1,60 @@
+/* V6 — responsive campaign, inspired by the supplied BAGZ reference. */
+:root{--campaign-pink:#f4c8cf;--header-pink:#f8dbe2;--campaign-ink:#841044}
+.announcement{background:var(--header-pink);color:var(--campaign-ink);font-weight:500;font-size:12px;line-height:1.4;padding:14px 10px;border-bottom:1px solid #ffffffa0}
+.header,.header.is-scrolled{background:var(--header-pink);border-bottom:1px solid #ffffffa0;color:var(--campaign-ink)}
+.header .icon:hover{background:#ffffff55}.header .mobile-favorites{display:none}.header .count{background:var(--deep)}
+.campaign.hero{background:linear-gradient(180deg,#f5c8ce 0%,#f6cbd1 44%,#eebec6 100%);overflow:hidden;min-height:0;aspect-ratio:2.75/1;max-height:660px;position:relative;isolation:isolate}
+.campaign.hero::before,.campaign.hero::after{display:none}
+.campaign-media{position:absolute;inset:0 auto 0 0;width:51%;z-index:-1;overflow:hidden;pointer-events:none}
+.campaign-media img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:left center}
+.campaign-media::after{content:'';position:absolute;inset:0 0 0 auto;width:18%;background:linear-gradient(90deg,transparent,#f5c8ce);opacity:.75;pointer-events:none}
+.campaign .campaign-inner{display:flex;justify-content:flex-start;align-items:center;width:100%;height:100%;max-width:none;min-height:0;padding:0;gap:0}
+.campaign .campaign-copy{width:50%;padding:clamp(14px,4vw,64px);text-align:center;direction:rtl;color:var(--campaign-ink)}
+.campaign .eyebrow{background:none;border:0;padding:0;border-radius:0;font-size:clamp(12px,1.25vw,18px);font-weight:500;letter-spacing:0}
+.campaign h1{font-size:clamp(30px,4.1vw,67px);font-weight:650;line-height:1.13;margin:8px 0 14px;letter-spacing:-.6px;color:var(--campaign-ink)}
+.campaign h1 span{color:var(--deep)}
+.campaign p{margin:0 auto 25px;font-size:clamp(14px,1.55vw,21px);color:var(--campaign-ink);max-width:none}
+.campaign .btn:not(.outline){background:white;border:1px solid var(--deep);color:var(--deep);border-radius:99px;box-shadow:none;padding:14px 32px;min-height:48px;font-weight:600}
+.campaign .btn:not(.outline):hover{background:var(--deep);color:white}
+body[data-page=home] .benefits{background:#fbe9ee;color:var(--deep);border:0;margin-top:clamp(24px,4vw,48px);padding:20px 8px;border-radius:0}
+body[data-page=home] .benefits div+div{border-inline-start:1px solid #eac6d4}
+body[data-page=home] .home-categories{padding-top:12px}
+body[data-page=home] .home-categories .section-title{justify-content:center;text-align:center}
+body[data-page=home] .home-categories .section-title>a{display:none}
+body[data-page=home] .home-categories .section-title h2::after{margin-inline:auto}
+body[data-page=home] .catalog-note{margin-block:16px 24px;text-align:center}
+@media(max-width:800px){
+.header .wrap{padding-inline:12px}.header .head{display:grid;grid-template-columns:76px minmax(0,1fr) 76px;direction:ltr;gap:0;min-height:78px;align-items:center}
+.header .menu{display:grid;grid-column:1;justify-self:start;grid-row:1;border-radius:0;background:transparent}
+.header .brand{grid-column:2;grid-row:1;justify-self:center;font-size:clamp(17px,5vw,25px);gap:5px;letter-spacing:-.9px;max-width:100%}
+.header .logo-shell{width:clamp(29px,9vw,43px);height:clamp(29px,9vw,43px);border-radius:10px}
+.header .actions{grid-column:3;grid-row:1;direction:ltr;justify-self:end;gap:3px}.header .actions .icon{width:34px;height:36px;padding:6px}.header .header-favorite{display:none}.header .mobile-favorites{display:block}
+.header .nav{direction:rtl;grid-column:1/-1;background:var(--header-pink);text-align:right}.header .search{direction:rtl}
+.campaign.hero{aspect-ratio:4/3;max-height:none}
+.campaign-media{width:100%;inset:0}.campaign-media img{object-fit:cover;object-position:center}.campaign-media::after{display:none}
+.campaign .campaign-inner{padding:0;gap:0;display:flex;min-height:0;align-items:center}
+.campaign .campaign-copy{width:52%;padding:6px 12px 6px 5px}
+.campaign .eyebrow{font-size:clamp(9px,2.45vw,16px)}
+.campaign h1{font-size:clamp(16px,5.35vw,42px);line-height:1.19;margin:5px 0 9px;letter-spacing:-.25px}
+.campaign p{font-size:clamp(10px,2.8vw,19px);line-height:1.4;margin:0 auto 17px}
+.campaign .btn:not(.outline){font-size:clamp(10px,2.9vw,17px);padding:9px clamp(10px,3.5vw,28px);min-height:40px;white-space:nowrap}
+body[data-page=home] .benefits{padding:16px 4px;margin-top:clamp(24px,10vw,50px);gap:3px;font-size:clamp(10px,2.8vw,14px)}
+body[data-page=home] .benefits small{font-size:clamp(9px,2.5vw,12px)}
+}
+@media(max-width:350px){.header .wrap{padding-inline:8px}.header .head{grid-template-columns:58px minmax(0,1fr) 58px;min-height:70px}.header .actions{gap:0}.header .actions .icon{width:29px;padding:5px}.header .brand{font-size:18px;gap:4px}.header .logo-shell{width:29px;height:29px}.announcement{font-size:10px;padding-block:11px}.campaign .campaign-copy{padding-right:7px}.campaign p{margin-bottom:10px}.campaign .btn:not(.outline){min-height:34px;padding:6px 9px}}
+@media(min-width:801px){.campaign-media{mask-image:linear-gradient(to right,#000 0%,#000 77%,transparent 100%);-webkit-mask-image:linear-gradient(to right,#000 0%,#000 77%,transparent 100%)}.campaign-media::after{display:none}}
+
+/* V8 — local, full-bleed banner; stable stacking and responsive composition. */
+.campaign.hero{aspect-ratio:2/1;max-height:none;isolation:isolate;background:#f4c8cf}
+.campaign-media{inset:0;width:100%;height:100%;z-index:0;mask-image:none;-webkit-mask-image:none}
+.campaign-media img{object-fit:cover;object-position:center 65%;width:100%;height:100%;opacity:1;transform:none}
+.campaign-media::after{display:none}
+.campaign .campaign-inner{position:relative;z-index:1}
+@media(max-width:800px){
+ .campaign.hero{aspect-ratio:4/3}
+ .campaign-media img{object-position:left center;transform:translateX(-10%) scale(1.04)}
+ .campaign-media::after{display:block;inset:0;width:100%;background:linear-gradient(90deg,transparent 38%,#f7c6c900 43%,#f7c6c9e8 63%,#f7c6c9 100%);opacity:1}
+ .campaign .campaign-copy{width:43%;padding-inline:6px 8px}
+ .campaign h1{font-size:clamp(16px,4.65vw,36px)}
+ .campaign .btn:not(.outline){padding-inline:clamp(8px,2.2vw,20px)}
+}
