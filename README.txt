@@ -6,3 +6,5 @@ V5: CSS/motion.css and js/motion.js add motion and visual refinements, with redu
 V6: responsive campaign and shared header. Banner asset assets/hero-banner.png is the local copy from this conversation; supplied hosting URL: https://i.ibb.co/pj5n5m7G/image.png. Local copy is used so the campaign works offline. Desktop and mobile use responsive CSS, text and CTA are HTML.
 
 V8: new handbag campaign saved locally as assets/hero-banner.webp (1774 × 887). Original external source retained as data-source only. No external request is needed for the banner. Responsive full-bleed composition and separate text overlay.
+
+V13: Google and Facebook OAuth only. Login also creates new accounts; register.html forwards to login.html. Password and recovery pages removed. See SOCIAL-AUTH-SETUP-AR.txt for required provider settings.

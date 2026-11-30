@@ -1,0 +1,16 @@
+LookyBags V13 — تسجيل الدخول عبر Google وFacebook فقط
+
+1. Authentication > Sign In / Providers: فعّل Google وFacebook بعد إعداد تطبيق OAuth لكل منهما. عطّل Email وApple وأي مزود آخر غير مطلوب. أبقِ Allow new users to sign up مفعلاً ليتمكن الزبائن الجدد من التسجيل عبر المزودين. عطّل تسجيل الدخول المجهول إن كان مفعلاً.
+2. Google: أنشئ OAuth Web Client في https://console.cloud.google.com/ وأضف رابط callback أدناه إلى Authorized redirect URIs. أدخل Client ID وClient Secret في Supabase فقط. أكمل إعدادات النشر.
+3. Facebook: أنشئ تطبيقاً في https://developers.facebook.com/apps/ وأضف Facebook Login. أضف رابط callback إلى Valid OAuth Redirect URIs. أدخل App ID وApp Secret في Supabase فقط. أكمل متطلبات النشر والخصوصية وحذف البيانات والمراجعة إن طلبت.
+
+Callback URL للمزودين:
+https://iwjihsdknkzlgfqfsujm.supabase.co/auth/v1/callback
+
+Authentication > URL Configuration:
+Site URL = رابط المتجر الحقيقي HTTPS
+Redirect URLs = رابط المتجر الحقيقي متبوعاً بـ /login.html (ومسار المجلد إن وجد). للتجربة http://localhost:8000/login.html.
+
+فك الضغط وشغّل START-WINDOWS.bat مع Python مثبتاً. لا تستخدم file://. يجب إتمام OAuth في نفس المتصفح والأصل (origin) الذي بدأ منه. لا تحتاج SMTP لتدفق تسجيل الدخول الاجتماعي نفسه. يتم إنشاء الحساب عند أول تسجيل دخول. يبقى البريد الوارد من المزود ضمن معلومات الحساب إذا كان متاحاً.
+لا تضع أسرار OAuth أو كلمة مرور قاعدة البيانات في الموقع. إعدادات لوحة Supabase لم تتغير من هذه الحزمة. اختبر تسجيل الدخول والخروج عبر المزودين بحسابات اختبار قبل النشر. لا تعتمد على user_metadata لمنح صلاحيات الإدارة. المتجر لا يزال تجريبياً؛ الطلبات والمنتجات لم تربط بعد بقاعدة البيانات.
+المراجع: https://supabase.com/docs/guides/auth/social-sign-in
