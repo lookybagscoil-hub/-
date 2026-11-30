@@ -9,3 +9,5 @@ Authorized JavaScript origins (إن احتجته): https://lookybagscoil-hub.git
 Google في Supabase: مفعّل، Facebook وApple وEmail: مغلقة. Allow new users to sign up: مفعّل.
 Google Cloud > Audience: إن كان Testing، أضف بريد الاختبار عند الحاجة أو انشر التطبيق عند جاهزية الموقع.
 لا تنشر المفاتيح السرية. افحص تسجيل الدخول فعليًا بعد النشر.
+
+V15: زر Facebook ظاهر ولكنه معطل مؤقتاً. بعد تفعيل المزود في Supabase عدّل facebook:false إلى facebook:true داخل enabledProviders في login.html وaccount.html وjs/auth.js.

@@ -10,3 +10,5 @@ V8: new handbag campaign saved locally as assets/hero-banner.webp (1774 × 887).
 V13: Google and Facebook OAuth only. Login also creates new accounts; register.html forwards to login.html. Password and recovery pages removed. See SOCIAL-AUTH-SETUP-AR.txt for required provider settings.
 
 V14: Google only; critical account styling and auth logic embedded on login and account pages; two SDK CDN sources, visible loading and error states. Deploy all folders. See SOCIAL-AUTH-SETUP-AR.txt.
+
+V15: Facebook is visible but disabled (coming soon). Google remains enabled. Fixed relative banner URL in inline account styles.
