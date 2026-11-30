@@ -58,3 +58,6 @@ body[data-page=home] .benefits small{font-size:clamp(9px,2.5vw,12px)}
  .campaign h1{font-size:clamp(16px,4.65vw,36px)}
  .campaign .btn:not(.outline){padding-inline:clamp(8px,2.2vw,20px)}
 }
+
+/* account access: preserved V15 header */
+.mobile-account{display:none}.account-dot{position:absolute;top:4px;right:4px;width:8px;height:8px;border-radius:50%;background:#c42c72;border:1px solid white}[hidden]{display:none!important}@media(max-width:800px){.header .head{grid-template-columns:98px minmax(0,1fr) 98px}.header .actions{gap:0}.header .actions .icon{width:32px}.header .mobile-account{display:block}}@media(max-width:420px){.header .head{grid-template-columns:38px minmax(0,1fr) 92px}.header .actions .icon{width:30px;padding:5px}.header .brand{font-size:clamp(17px,5vw,21px)}.header .logo-shell{width:29px;height:29px}}
