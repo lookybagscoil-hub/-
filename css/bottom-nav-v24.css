@@ -1,0 +1,35 @@
+/* V24 — light frosted glass, restrained berry accent, dedicated search. */
+.lb-bottom-nav{display:none}
+.lb-search-panel{display:flex;flex-direction:column;gap:10px;margin:0 0 22px}
+.lb-search-field{position:relative;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e8dce3;border-radius:19px;padding:0 17px;box-shadow:0 5px 22px #84104409;color:#841044}
+.lb-search-field svg{width:23px;height:23px;flex:none}
+.lb-search-field input{border:0;outline:0;box-shadow:none;background:transparent;padding:15px 0;width:100%;min-width:0;font-size:16px;color:var(--ink)}
+.lb-search-field:focus-within{border-color:#c42c72;box-shadow:0 0 0 3px #c42c7214}
+.lb-search-field input:focus-visible{outline:none}
+@media(max-width:800px){
+ :root{--lb-tab-height:70px;--lb-tab-inset:13px;--lb-tab-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+ body.lb-has-bottom-nav{padding-bottom:calc(var(--lb-tab-height) + var(--lb-tab-bottom) + 24px)}
+ body.lb-has-bottom-nav .header .head{grid-template-columns:40px minmax(0,1fr) 40px}
+ body.lb-has-bottom-nav .header .actions{display:none}
+ .lb-bottom-nav{position:fixed;z-index:25;bottom:var(--lb-tab-bottom);left:50%;transform:translateX(-50%);width:calc(100% - 2 * var(--lb-tab-inset));max-width:500px;height:var(--lb-tab-height);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;direction:rtl;padding:4px 5px 5px;border:1px solid #fff9;border-radius:28px;background:#fff5f8f5;box-shadow:0 8px 28px #4f163624,0 1px 5px #4f163619,inset 0 1px 0 #fff;color:#806875;font-family:var(--font);-webkit-tap-highlight-color:transparent}
+ @supports ((backdrop-filter:blur(20px)) or (-webkit-backdrop-filter:blur(20px))){.lb-bottom-nav{background:linear-gradient(135deg,#fff9,#fceaf16e);-webkit-backdrop-filter:blur(24px) saturate(155%);backdrop-filter:blur(24px) saturate(155%)}}
+ .lb-tab{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;margin:0;padding:5px 0 8px;border:0;border-radius:21px;color:#68505f;background:transparent;font-size:11px;font-weight:500;line-height:1.25;white-space:nowrap;transition:color .2s ease,background .2s ease,transform .2s ease;user-select:none;text-align:center}
+ .lb-tab svg{display:block;width:24px;height:24px;flex:none}
+ .lb-tab[aria-current="page"]{color:#8d154c;font-weight:700;background:#c42c7210}
+ .lb-tab[aria-current="page"]:after{content:'';position:absolute;bottom:3px;width:15px;height:3px;border-radius:5px;background:#c42c72;left:calc(50% - 7.5px)}
+ .lb-tab:active{transform:scale(.95)}
+ .lb-tab:focus-visible{outline:2px solid #841044;outline-offset:-2px}
+ .lb-tab-account{padding-top:31px;justify-content:center;color:#841044;overflow:visible}
+ .lb-account-orb{position:absolute;top:-15px;left:50%;transform:translateX(-50%);width:52px;height:52px;display:grid;place-items:center;border:1.5px solid #fff;border-radius:50%;background:linear-gradient(145deg,#fff,#fbe4ed);color:#a51e5c;box-shadow:0 4px 13px #84104429,0 0 0 1px #d9adc5,inset 0 0 0 5px #ffffff64;transition:transform .2s ease}
+ .lb-account-orb svg{width:27px;height:27px}
+ .lb-tab-account:active .lb-account-orb{transform:translateX(-50%) scale(.94)}
+ .lb-tab-account.lb-signed-in .lb-account-orb:after{content:'';position:absolute;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#36946e;bottom:1px;right:1px}
+ .lb-cart-icon{position:relative;display:block}
+ .lb-cart-badge{position:absolute;inset-inline-end:-8px;top:-5px;min-width:17px;height:17px;padding:1px 4px;display:grid;place-items:center;background:#a91e5d;color:#fff;border-radius:10px;border:1px solid #fff;font-size:10px;font-weight:700;line-height:1}
+ .lb-cart-badge[hidden]{display:none}
+ .lb-has-bottom-nav .toast{bottom:calc(var(--lb-tab-height) + var(--lb-tab-bottom) + 22px);z-index:30}
+ body.lb-keyboard-open .lb-bottom-nav{visibility:hidden;pointer-events:none}
+ body.lb-keyboard-open .toast{bottom:20px}
+}
+@media(max-width:350px){:root{--lb-tab-inset:8px;--lb-tab-height:66px}.lb-bottom-nav{padding-inline:3px;border-radius:24px}.lb-tab{font-size:10px;gap:3px}.lb-tab svg{width:22px;height:22px}.lb-account-orb{width:48px;height:48px;top:-13px}.lb-account-orb svg{width:25px;height:25px}.lb-tab-account{padding-top:28px}}
+@media(prefers-reduced-motion:reduce){.lb-tab,.lb-account-orb{transition:none}}
