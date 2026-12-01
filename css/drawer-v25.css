@@ -1,0 +1,41 @@
+/* V25 — full-height RTL mobile drawer; desktop header and V24 bottom tabs unchanged. */
+.lb-drawer:not([open]){display:none}
+.lb-drawer{font-family:var(--font);color:var(--ink);border:0;padding:0;margin:0;position:fixed;top:0;right:0;bottom:0;left:auto;width:min(88vw,360px);max-width:none;height:100vh;height:100dvh;max-height:none;border-radius:24px 0 0 24px;background:#fffafd;box-shadow:-12px 0 48px #32102526;overflow:hidden;direction:rtl;}
+.lb-drawer[open]{display:flex;flex-direction:column;animation:lb-drawer-enter .3s cubic-bezier(.2,.8,.2,1) both;}
+.lb-drawer::backdrop{background:rgba(36,15,28,.38);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:lb-drawer-fade .3s ease both;}
+.lb-drawer.lb-drawer-closing{animation:lb-drawer-exit .22s ease both;}
+.lb-drawer.lb-drawer-closing::backdrop{animation:lb-drawer-fade .22s ease reverse both;}
+@keyframes lb-drawer-enter{from{transform:translateX(105%)}to{transform:translateX(0)}}
+@keyframes lb-drawer-exit{to{transform:translateX(105%)}}
+@keyframes lb-drawer-fade{from{opacity:0}to{opacity:1}}
+html.lb-drawer-open{overflow:hidden;overscroll-behavior:none;}
+html.lb-drawer-open body{position:fixed;top:var(--lb-drawer-scroll,0);width:100%;overflow:hidden;}
+.lb-drawer-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:calc(18px + env(safe-area-inset-top,0px)) 19px 16px;border-bottom:1px solid #eedde5;background:#fff;flex:none;}
+.lb-drawer-brand{display:flex;direction:ltr;align-items:center;gap:8px;color:var(--deep);font:700 25px/1 Georgia,serif;letter-spacing:-1.1px;white-space:nowrap;}
+.lb-drawer-brand em{color:var(--pink);font-style:normal;}
+.lb-drawer-mark{display:grid;place-items:center;width:35px;height:35px;background:linear-gradient(145deg,#df6a9b,#a11a55);border-radius:12px;color:#fff;font:italic 700 20px Georgia,serif;letter-spacing:-2px;}
+.lb-drawer-close{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid #ead9e2;background:#faf1f5;color:#841044;flex:none;}
+.lb-drawer-close svg,.lb-drawer-icon svg{width:21px;height:21px;display:block;}
+.lb-drawer-scroll{min-height:0;flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:18px 15px 12px;}
+.lb-drawer-intro{padding:18px 15px;background:linear-gradient(140deg,#f5dbe7,#fff2f7);border:1px solid #eed8e3;border-radius:19px;margin-bottom:22px;}
+.lb-drawer-kicker{display:block;font-size:9px;font-weight:600;letter-spacing:1.7px;color:#9e4570;direction:ltr;text-align:right;}
+.lb-drawer-intro h2{font-size:22px;line-height:1.3;margin:7px 0 4px;color:#6b173d;font-weight:600;}
+.lb-drawer-intro p{font-size:12px;margin:0;color:#785566;}
+.lb-drawer-section{font-size:11px;color:#8d6a7b;font-weight:500;margin:0 8px 7px;}
+.lb-drawer-link{display:flex;align-items:center;gap:12px;border-radius:13px;min-height:48px;padding:6px 9px;margin-bottom:3px;color:#46303d;font-size:14px;font-weight:500;transition:background .18s,color .18s;}
+.lb-drawer-link[aria-current=page]{background:#f5e1eb;color:#841044;font-weight:700;}
+.lb-drawer-link:hover{background:#f7e8ef;color:#841044;}
+.lb-drawer-icon{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:10px;color:#a33a69;background:#fff;border:1px solid #f1e2e9;}
+.lb-drawer-link[aria-current=page] .lb-drawer-icon{background:#fff7fb;color:#b52166;border-color:#ecd0de;}
+.lb-drawer-label{flex:1;min-width:0;}
+.lb-drawer-arrow{color:#b89ba9;display:grid;place-items:center;width:17px;}
+.lb-drawer-arrow svg{width:15px;height:15px;}
+.lb-drawer-personal{border-top:1px solid #efdee7;margin-top:15px;padding-top:15px;}
+.lb-drawer-footer{padding:13px 19px calc(13px + env(safe-area-inset-bottom,0px));border-top:1px solid #eedde5;display:flex;flex-direction:column;gap:3px;align-items:center;background:#fff;color:#957686;font-size:11px;flex:none;}
+.lb-drawer-footer span:first-child{font-size:10px;letter-spacing:2px;color:#841044;font-weight:600;}
+@media(max-width:800px){.header #nav,.header #nav.open{display:none!important;}}
+@media(prefers-reduced-motion:reduce){.lb-drawer[open],.lb-drawer::backdrop,.lb-drawer.lb-drawer-closing,.lb-drawer.lb-drawer-closing::backdrop{animation:none;}.lb-drawer-link{transition:none;}}
+
+.lb-drawer-mark{position:relative;overflow:hidden;flex:none;}
+.lb-drawer-mark img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:scale(1.12);background:#c42c72;}
+.lb-drawer-mark img[hidden]{display:none;}
