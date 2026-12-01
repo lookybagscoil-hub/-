@@ -18,3 +18,7 @@
 .product .product-photo > .discount {inset-inline-start:auto;inset-inline-end:auto;right:auto;left:10px;top:10px;}
 @media(max-width:480px){.product > .heart[data-favorite], .lb-home28 .product > .heart[data-favorite]{right:7px;top:7px;width:36px;height:36px;border-radius:12px}.product > .heart .lb-favorite-glyph{width:20px;height:20px}.product .product-photo > .discount{left:7px;top:7px}}
 @media(prefers-reduced-motion:reduce){.product > .heart[data-favorite]{transition:none;}}
+
+
+/* V33 | empty cart / favorites illustration state */
+.empty-cart-state{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:32px 20px 38px;border:1px solid #f1dbe5;border-radius:28px;background:linear-gradient(180deg,#fffafd 0%,#fff5f9 100%);box-shadow:0 14px 38px rgba(132,16,68,.06);color:#6f5262}.empty-cart-illustration{width:min(250px,72vw);height:auto;filter:drop-shadow(0 14px 28px rgba(132,16,68,.08))}.empty-cart-state h3{margin:2px 0 0;color:#841044;font-size:clamp(24px,4vw,30px);line-height:1.25;font-weight:800}.empty-cart-state p{margin:0;max-width:420px;text-align:center;color:#8a6c7c;font-size:14px;line-height:1.8}.empty-cart-state .btn{margin-top:8px;min-width:200px}.empty-cart-summary{display:grid;gap:12px}.empty-cart-summary .muted{margin:0;text-align:center}@media(max-width:560px){.empty-cart-state{padding:26px 16px 30px;border-radius:24px}.empty-cart-illustration{width:min(220px,74vw)}.empty-cart-state h3{font-size:23px}.empty-cart-state p{font-size:13px}.empty-cart-state .btn{min-width:100%}}
