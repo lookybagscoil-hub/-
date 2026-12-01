@@ -1,0 +1,6 @@
+/* Empty favorites only. */
+body[data-page="favorites"].lb-favorites-empty .toolbar,body[data-page="favorites"].lb-favorites-empty .catalog-note{display:none}
+.lb-empty-favorites{grid-column:1/-1;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;padding:clamp(25px,5vw,64px) 16px 48px;min-height:340px;background:linear-gradient(160deg,#fff9fb,#fff);border-radius:24px}
+.lb-empty-favorites img{width:clamp(175px,42vw,260px);height:auto;object-fit:contain}
+.lb-empty-favorites h2{color:#841044;font-size:clamp(19px,4.6vw,27px);line-height:1.45;margin:4px 0 0;font-weight:700}
+.lb-empty-favorites .btn{border-radius:999px;min-width:160px;margin-top:5px;padding-inline:28px}
