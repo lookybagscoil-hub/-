@@ -1,0 +1,4 @@
+/* Multi-category catalog */
+@media(min-width:801px){.head .nav{flex-wrap:wrap;justify-content:center;column-gap:15px;row-gap:6px;flex:1;min-width:0}.head .nav a{white-space:nowrap}.head .brand,.head .actions{flex-shrink:0}}
+.filters{gap:7px}.filters .chip{white-space:nowrap}.home-categories28 .home-cat{flex:0 0 158px}
+@media(max-width:560px){.toolbar .filters{flex-wrap:nowrap;overflow-x:auto;width:100%;padding:3px 1px 8px;scrollbar-width:none}.toolbar .filters::-webkit-scrollbar{display:none}.home-categories28 .home-cat{flex-basis:145px}}
